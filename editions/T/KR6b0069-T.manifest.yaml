@@ -19,7 +19,7 @@ metadata:
     short: T
 assets:
   parts:
-  - {seq: 0, filename: KR6b0069_000-T.yaml, hash: 'sha256:df64c350ff62b2e3771870bddb4a6a6a0e8a270fab53126cbdc5f2db7abf3c7d'}
+  - {seq: 0, filename: KR6b0069_000-T.yaml, hash: 'sha256:81e2285d3bddcc8aa86c7721783ecdcca696b6ffafca5629b74a4b926b924868'}
   - {seq: 1, filename: KR6b0069_001-T.yaml, hash: 'sha256:41a5c5e7bc2cac9421ebc86592f3745bc6d429907d81018efd3be1a16c5749ee'}
   - {seq: 2, filename: KR6b0069_002-T.yaml, hash: 'sha256:1cdc83016984dbda91e59915295ee53ab603fa0ebb39c4dd2adf1204247c8e2f'}
   - {seq: 3, filename: KR6b0069_003-T.yaml, hash: 'sha256:9f52e40acc38c1099af5c81c6cb83e121eebeb6cf1d488fbfcb20edf40b87c19'}
@@ -51,7 +51,7 @@ assets:
   - {seq: 29, filename: KR6b0069_029-T.yaml, hash: 'sha256:4d28d07537603640b3ee99bc8a7e0a0ff7d64d0414d2047975b6131ef6d698e6'}
   - {seq: 30, filename: KR6b0069_030-T.yaml, hash: 'sha256:4e42791db1a4db75c09c0141aeb17fcd36e698b3ee8f7f7a306b3a1ec69e39e0'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6b0069_000-T.markers.yaml, hash: 'sha256:df7f26f36379f085d1e9ea77fa9c030c8f999471aabf228e0fd7926fb7fb20ad'}
+  - {seq: 0, role: markers, filename: assets/KR6b0069_000-T.markers.yaml, hash: 'sha256:e4eb8373ce04b18bbccbd3f5120853bac0d6a14421f4af0938b68670a89c1d18'}
   - {seq: 1, role: markers, filename: assets/KR6b0069_001-T.markers.yaml, hash: 'sha256:1f05dc600622c7a32cef2875eb58beb414c945cef2fdbd0291e8b5c6272f5a2b'}
   - {seq: 2, role: markers, filename: assets/KR6b0069_002-T.markers.yaml, hash: 'sha256:06e5281d183781c60ca1eb7cb67976435c4c3feb48ee37150ebc1f9f24750d82'}
   - {seq: 3, role: markers, filename: assets/KR6b0069_003-T.markers.yaml, hash: 'sha256:b2bd670bf86143c621072582b4bbe49d6e0336802bd5407f015c63742e3d479b'}
@@ -87,7 +87,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6b0069_T_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 序
@@ -763,4 +763,4 @@ table_of_contents:
   label: 出曜經卷第三十
   type: juan
   level: 1
-hash: sha256:64d6f847178022ac1769ad89bb5a883d658abe91fc37666104be2fea5cb38e38
+hash: sha256:44a9d8b460ba993bf717b4875a9e205000fc9f4453491bfa0143b00744873fba

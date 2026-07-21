@@ -45,7 +45,7 @@ editions:
 - short: T
 assets:
   parts:
-  - {seq: 0, filename: KR6b0069_000.yaml, hash: 'sha256:60459cf70788029ab797a206550a168516f8bb458cfe410f4280c80e442ddcaa'}
+  - {seq: 0, filename: KR6b0069_000.yaml, hash: 'sha256:1eb29090f3813c7dad35ee2904d84399691ff8366bbb77a7886104a72cb0165f'}
   - {seq: 1, filename: KR6b0069_001.yaml, hash: 'sha256:55c2f34ef5682f24a093532dac228d0edfc7feaa4afde51173fb549b7f6315ca'}
   - {seq: 2, filename: KR6b0069_002.yaml, hash: 'sha256:38ba45dc9d4a4f87c7fb895902749d17ffeb08e49e0340158641aace05b9aab5'}
   - {seq: 3, filename: KR6b0069_003.yaml, hash: 'sha256:ae8d53c273ab74952abb13d99276ef20a8843e95a394928dc03ac257188a6283'}
@@ -77,7 +77,7 @@ assets:
   - {seq: 29, filename: KR6b0069_029.yaml, hash: 'sha256:225242fe24c3e013d0ce59d9ca0271091f90d107d20f3376b3a8ba8e381d3905'}
   - {seq: 30, filename: KR6b0069_030.yaml, hash: 'sha256:db55836b32f4ba1be46e5da8b916a21438d5d4bcd89569e0b979514a405ac0ef'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6b0069_000.markers.yaml, hash: 'sha256:6b3701e5c84702de96c19f9e584e0ba9aca26d4679da9e5d1dd067351e33ee50'}
+  - {seq: 0, role: markers, filename: assets/KR6b0069_000.markers.yaml, hash: 'sha256:0e5c4cadf8a24d3ff62f9f04dfaab8e289ff777d9721d4eeaf9d2bb4955537b0'}
   - {seq: 1, role: markers, filename: assets/KR6b0069_001.markers.yaml, hash: 'sha256:d41c2f5be7586400c7a5fd586665861ad7b0d317c27e8ecb6a11cb58cf05ac19'}
   - {seq: 2, role: markers, filename: assets/KR6b0069_002.markers.yaml, hash: 'sha256:874c4c973dc609148eaa046ff05a6cf7e8eb1899ccfe64a45b53af717e9c4a31'}
   - {seq: 3, role: markers, filename: assets/KR6b0069_003.markers.yaml, hash: 'sha256:362eb991b1f2e962c69f639c80f62801a987ce74e3cfa0505c2374825b79d38b'}
@@ -113,7 +113,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6b0069_T_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 序
@@ -789,7 +789,7 @@ table_of_contents:
   label: 出曜經卷第三十
   type: juan
   level: 1
-hash: sha256:63c2a0aaf88d2b167e9739711acb298582ad13482ac4caa19674fcaa3f0b104a
+hash: sha256:ea8d120c44ec5cafba55b4e55b4751ee8c9b04cf991be80c44628ed1b7611dc3
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
